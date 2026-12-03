@@ -37,7 +37,7 @@ Applied modeling and software
 * **Prediction-Market Calibration and Efficiency.** Independent research, 2026 -- present.
   * Designed an ingestion and analytics pipeline for Kalshi exchange data (REST client with retry/backoff, DuckDB schema, historical backfill, live polling) and calibration diagnostics: Brier scores with Murphy decomposition, reliability diagrams, martingale tests of price efficiency, and internal-consistency checks across mutually exclusive contracts.
 * **SIAM Graduate Student Mathematical Modeling Camp.** Infectious Disease Modeling Team, June 9--12, 2026.
-  * Built the Python parameter-sweep framework for a spatial kinetic Monte Carlo SIRV epidemic model, with parallelized, seed-controlled reproducible runs; added stochastic recovery and immunity-loss transitions and an Euler--Lotka estimator of the effective reproduction number. Code: [github.com/tbabou/GSMMC-Infectious-Diseases](https://github.com/tbabou/GSMMC-Infectious-Diseases).
+  * Built the Python parameter-sweep framework for a spatial kinetic Monte Carlo SIRV epidemic model, with parallelized, seed-controlled reproducible runs; added stochastic recovery and immunity-loss transitions and an Euler--Lotka estimator of the effective reproduction number. Code: [github.com/tbabou/GSMMC-Infectious-Diseases](https://github.com/tbabou/GSMMC-Infectious-Diseases). Archived on Zenodo (v1.0.2): [doi:10.5281/zenodo.21043257](https://doi.org/10.5281/zenodo.21043257).
 * **Mathematical Problems in Industry Workshop.** Team member, industry problem from Vironix, June 14--18, 2026.
   * Led simulation of the permanent-structural-damage and damage-to-disease-activity feedback components of a mechanistic model of chronic gastrointestinal disease.
 

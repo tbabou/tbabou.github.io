@@ -39,7 +39,7 @@ I designed an ingestion and analytics pipeline for Kalshi exchange data: a REST 
 
 SIAM Graduate Student Mathematical Modeling Camp, Infectious Disease Modeling Team, June 9--12, 2026.
 
-I built the Python parameter-sweep framework for a spatial kinetic Monte Carlo SIRV epidemic model, with parallelized, seed-controlled reproducible runs. I also added stochastic recovery and immunity-loss transitions and an Euler--Lotka estimator of the effective reproduction number. Code: [github.com/tbabou/GSMMC-Infectious-Diseases](https://github.com/tbabou/GSMMC-Infectious-Diseases).
+I built the Python parameter-sweep framework for a spatial kinetic Monte Carlo SIRV epidemic model, with parallelized, seed-controlled reproducible runs. I also added stochastic recovery and immunity-loss transitions and an Euler--Lotka estimator of the effective reproduction number. Code: [github.com/tbabou/GSMMC-Infectious-Diseases](https://github.com/tbabou/GSMMC-Infectious-Diseases). Archived on Zenodo (v1.0.2): [doi:10.5281/zenodo.21043257](https://doi.org/10.5281/zenodo.21043257).
 
 ### Mechanistic model of chronic gastrointestinal disease
 
