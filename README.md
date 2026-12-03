@@ -13,7 +13,7 @@ Source for Talla F. Babou's personal website, served by GitHub Pages at <https:/
 | Top menu | `_data/navigation.yml` |
 | Sidebar, site title, description | `_config.yml` |
 
-The sidebar photo is `images/linkedin_profile.jpeg`. Downloadable files, such as a CV PDF, go in `files/` and are served at `https://tbabou.github.io/files/<name>`.
+The sidebar photo is `images/headshot.jpg`, a square image that the theme displays as a circle. Downloadable files, such as a CV PDF, go in `files/` and are served at `https://tbabou.github.io/files/<name>`.
 
 ## Run locally
 
